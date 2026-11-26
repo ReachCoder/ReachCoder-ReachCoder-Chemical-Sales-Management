@@ -202,13 +202,6 @@ export default function Header({ onMenuClick }) {
             <Menu size={22} />
           </button>
 
-          <div className="hidden w-full max-w-[420px] items-center gap-3 rounded-xl border border-white/10 bg-[#242424] px-4 py-2.5 sm:flex">
-            <Search size={18} className="shrink-0 text-gray-500" />
-            <span className="truncate text-xs text-gray-500">
-              Search customers, products, sales...
-            </span>
-          </div>
-
           <div className="flex items-center gap-2 sm:hidden">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-orange-500 text-white">
               <FlaskConical size={20} />
